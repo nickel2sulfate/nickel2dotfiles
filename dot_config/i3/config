@@ -192,6 +192,7 @@ bindsym $mod+l exec "sleep 0.1 && i3lock --blur 5"
 #exec_always setxkbmap -option grp:caps_toggle "us,ru" -option "grp:caps_toggle,grp_led:caps"
 
 
+
 #desktop look
 exec --no-startup-id autorandr --change
 exec nitrogen --restore &

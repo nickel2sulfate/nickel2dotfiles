@@ -3,9 +3,9 @@
     font = Hack 10
     frame_color = "#89b4fa"
     width = 300
-    height = 300
+    height = (0, 300)
     origin = top-right
-    offset = 10x50
+    offset = (10, 50)
     #color = "#000000"
     frame_width = 2
 
@@ -119,7 +119,7 @@
     separator_color = frame
 
     # dmenu path
-    rofi -dmenu -p dunst:
+    rofi -dmenu = -p dunst:
 
     # browser for opening urls in context menu
     browser = /usr/bin/firefox -new-tab
