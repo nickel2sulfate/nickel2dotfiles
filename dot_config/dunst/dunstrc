@@ -119,7 +119,7 @@
     separator_color = frame
 
     # dmenu path
-    rofi -dmenu = -p dunst:
+    dmenu = /usr/bin/rofi -dmenu -p dunst:
 
     # browser for opening urls in context menu
     browser = /usr/bin/firefox -new-tab
@@ -186,7 +186,7 @@
     summary = *signed off*
     urgency = low
 
-[music]
-    appname = Spotify
-    summary = "Now playing"
-    urgency = low
+#[music]
+#    appname = Spotify
+#    summary = "Now playing"
+#    urgency = low
