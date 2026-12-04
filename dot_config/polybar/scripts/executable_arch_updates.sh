@@ -25,7 +25,7 @@ if ! [[ $updates_arch =~ $re ]] ; then
    updates_aur=999; exit 1
 fi
 
-if ! [[ $updates_arch =~ $re ]] ; then
+if ! [[ $updates_aur =~ $re ]] ; then
    updates_aur=999; exit 1
 fi
 
