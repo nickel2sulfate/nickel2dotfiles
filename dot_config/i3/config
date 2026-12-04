@@ -208,9 +208,7 @@ exec --no-startup-id discord
 exec --no-startup-id telegram
 
 exec_always mkfifo /tmp/xobpipe && tail -f /tmp/xobpipe | xob -t 2170 & disown
-test -p "$FIFO" || mkfifo "$FIFO";\
-pkill -x xob; \
-tail -f "$FIFO" | xob & \
+
 #exec ~/.i3/launch.sh
 
 ########################################################################
