@@ -207,8 +207,7 @@ exec --no-startup-id /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
 exec --no-startup-id discord
 exec --no-startup-id telegram
 
-exec_always mkfifo /tmp/xobpipe && tail -f /tmp/xobpipe |  xob -t 2170 & disown
-
+exec_always --no-startup-id sh -c 'FIFO="${XDG_RUNTIME_DIR:-/tmp}/xobpipe"; test -p "$FIFO" || mkfifo "$FIFO"; pkill -x xob; pkill -f "[t]ail -f $FIFO"; tail -f "$FIFO" | xob -t 1500 -m 100'
 #exec ~/.i3/launch.sh
 
 ########################################################################
