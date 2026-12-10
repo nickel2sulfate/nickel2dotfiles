@@ -178,6 +178,10 @@ bindsym $mod+Shift+p exec qalculate-gtk
 ## This keybind will lock the screen. The lockscreen.
 bindsym $mod+l exec "sleep 0.1 && i3lock --blur 5"
 
+##brightness
+bindsym XF86MonBrightnessUp exec --no-startup-id brightnessctl set +5%
+bindsym XF86MonBrightnessDown exec --no-startup-id brightnessctl set 5%-
+
 ########################################################################
 ########################################################################
 ####
