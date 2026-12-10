@@ -6,9 +6,9 @@ case "$1" in
         ;;
     *)
         if [ "$(dunstctl is-paused)" = "true" ]; then
-            echo "%{F${disabled}}%{F-}""
+            echo "%{F#585b70}%{F-}"
         else
-           echo ""
+           echo "%{F#cdd6f4}%{O3}%{O4}%{F-}"
         fi
         ;;
 esac
