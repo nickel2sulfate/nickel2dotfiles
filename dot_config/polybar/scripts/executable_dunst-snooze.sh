@@ -6,7 +6,7 @@ case "$1" in
         ;;
     *)
         if [ "$(dunstctl is-paused)" = "true" ]; then
-            echo ""
+            echo "%{F${disabled}}%{F-}""
         else
            echo ""
         fi
