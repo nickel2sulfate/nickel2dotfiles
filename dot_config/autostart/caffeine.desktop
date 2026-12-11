@@ -1,7 +1,6 @@
 [Desktop Entry]
-Exec=/usr/bin/caffeine
 Name=caffeine
-Exec=caffeine-ng
+Exec=caffeine
 Icon=caffeine-gtk
 Comment=utility to temporarily disable (inhibit) screensavers
 Type=Application
