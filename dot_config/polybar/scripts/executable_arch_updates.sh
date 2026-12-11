@@ -1,32 +1,21 @@
 #!/usr/bin/env bash
-set -euo pipefail
+set -uo pipefail
 
-if ! updates_arch=$(checkupdates 2> /dev/null | wc -l ); then
-    updates_arch=0
+count() { grep -c '[^[:space:]]' || true; }
+
+cache="${XDG_CACHE_HOME:-$HOME/.cache}/polybar/updates-aur"
+mkdir -p "$(dirname "$cache")"
+
+updates_arch=$(checkupdates 2> /dev/null | count)
+
+errfile=$(mktemp)
+aur_out=$(yay -Qum 2>"$errfile")
+if grep -q 'request failed' "$errfile"; then
+    updates_aur=$(cat "$cache" 2> /dev/null || echo 0)
+else
+    updates_aur=$(printf '%s\n' "$aur_out" | count)
+    printf '%s\n' "$updates_aur" > "$cache"
 fi
+rm -f "$errfile"
 
-if ! updates_aur=$(yay -Qum | wc -l); then
-# if ! updates_aur=$(cower -u 2> /dev/null | wc -l); then
-# if ! updates_aur=$(trizen -Su --aur --quiet | wc -l); then
-    updates_aur=0
-fi
-
-updates=$(("$updates_arch" + "$updates_aur"))
-
-#if [ "$updates" -gt 0 ]; then
-#    echo "# $updates"
-#else
-#    echo ""
-#fi
-
-
-re='^[0-9]+$'
-if ! [[ $updates_arch =~ $re ]] ; then
-   updates_aur=999; exit 1
-fi
-
-if ! [[ $updates_aur =~ $re ]] ; then
-   updates_aur=999; exit 1
-fi
-
-echo " 󰚰 : $(($updates_arch + $updates_aur))"
+echo " 󰚰 : $((updates_arch + updates_aur))"
