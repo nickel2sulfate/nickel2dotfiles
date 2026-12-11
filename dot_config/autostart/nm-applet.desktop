@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=NetworkManager Applet
+Exec=nm-applet.gtk
+Terminal=false
+NoDisplay=true
+NotShowIn=KDE;GNOME;

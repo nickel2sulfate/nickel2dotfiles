@@ -1,0 +1,8 @@
+[Desktop Entry]
+Exec=/usr/bin/caffeine
+Name=caffeine
+Exec=caffeine-ng
+Icon=caffeine-gtk
+Comment=utility to temporarily disable (inhibit) screensavers
+Type=Application
+NotShowIn=KDE;GNOME;

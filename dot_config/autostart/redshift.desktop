@@ -1,0 +1,7 @@
+ini
+[Desktop Entry]
+Type=Application
+Name=Redshift
+Exec=redshift-gtk
+Terminal=false
+NotShowIn=KDE;GNOME;
