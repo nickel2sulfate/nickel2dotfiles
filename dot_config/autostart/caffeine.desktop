@@ -1,7 +1,7 @@
 [Desktop Entry]
 Name=caffeine
 Exec=caffeine
-Icon=caffeine-gtk
+Icon=caffeine
 Comment=utility to temporarily disable (inhibit) screensavers
 Type=Application
 NotShowIn=KDE;GNOME;
