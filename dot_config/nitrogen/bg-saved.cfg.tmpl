@@ -1,4 +1,5 @@
+{{- $laptop := eq .machine "laptop" }}
 [xin_-1]
-file=/home/nsims/.config/i3/./koishi.jpg
-mode=4
+file=/home/nsims/.config/i3/koishi.jpg
+mode={{ if $laptop }}5{{ else }}4{{ end }}
 bgcolor=#000000
