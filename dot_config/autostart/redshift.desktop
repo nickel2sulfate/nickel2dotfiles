@@ -2,5 +2,6 @@
 Type=Application
 Name=Redshift
 Exec=redshift-gtk
+Icon=redshift
 Terminal=false
 NotShowIn=KDE;GNOME;

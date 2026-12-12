@@ -1,6 +1,6 @@
 [Desktop Entry]
 Name=flameshot
-Icon=flameshot-gtk
+Icon=flameshot
 Exec=flameshot
 Terminal=false
 Type=Application
