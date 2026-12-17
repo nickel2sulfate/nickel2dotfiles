@@ -7,7 +7,7 @@
 APIKEY='{{ (vault "chezmoi/sims.family/nicole/Weatherkey").data.data.Key }}'
 # Leave CITY_NAME empty to pick your location automatically from ipinfo.io.
 # Otherwise set CITY_NAME (and optionally COUNTRY_CODE), e.g. CITY_NAME='Milwaukee'.
-CITY_NAME='Madison'
+CITY_NAME='Verona,WI'
 COUNTRY_CODE='US'
 # Desired output language
 LANG="en"
@@ -24,27 +24,27 @@ UNITS="imperial"
 
 # Color Settings ______________________________________________________________
 
-COLOR_CLOUD="#606060"
-COLOR_THUNDER="#d3b987"
-COLOR_LIGHT_RAIN="#73cef4"
-COLOR_HEAVY_RAIN="#b3deef"
-COLOR_SNOW="#FFFFFF"
-COLOR_FOG="#606060"
-COLOR_TORNADO="#d3b987"
-COLOR_SUN="#ffc24b"
+COLOR_CLOUD="#7f849c" 
+COLOR_THUNDER="#d3b987" 
+COLOR_LIGHT_RAIN="#89dceb"
+COLOR_HEAVY_RAIN="#74c7ec"
+COLOR_SNOW="#cdd6f4"
+COLOR_FOG="#6c7086" 
+COLOR_TORNADO="#fab387"
+COLOR_SUN="#f9e2af"
 COLOR_MOON="#FFFFFF"
-COLOR_ERR="#f43753"
-COLOR_WIND="#73cef4"
-COLOR_COLD="#b3deef"
-COLOR_HOT="#f43753"
-COLOR_NORMAL_TEMP="#FFFFFF"
+COLOR_ERR="#f38ba8" 
+COLOR_WIND="#89b4fa"
+COLOR_COLD="#94e2d5" 
+COLOR_HOT="#eba0ac"
+COLOR_NORMAL_TEMP="#cdd6f4" 
 
 # Leave "" if you want the default polybar color
 COLOR_TEXT=""
 # Polybar settings ____________________________________________________________
 
 # Font for the weather icons
-WEATHER_FONT_CODE=4
+WEATHER_FONT_CODE=5
 
 # Font for the thermometer icon
 TEMP_FONT_CODE=4
