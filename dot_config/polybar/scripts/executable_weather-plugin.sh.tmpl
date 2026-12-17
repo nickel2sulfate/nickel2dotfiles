@@ -4,10 +4,10 @@
 
 # API settings ________________________________________________________________
 
-APIKEY=`cat $HOME/.owm-key`
+APIKEY='{{ (vault "chezmoi/sims.family/nicole/Weatherkey").data.data.Key }}'
 # if you leave these empty location will be picked based on your ip-adres
-CITY_NAME='Rome'
-COUNTRY_CODE='IT'
+CITY_NAME=' '
+COUNTRY_CODE='US'
 # Desired output language
 LANG="en"
 # UNITS can be "metric", "imperial" or "kelvin". Set KNOTS to "yes" if you
@@ -19,7 +19,7 @@ LANG="en"
 # imperial | Fahrenheit  | miles/hour
 # kelvin   | Kelvin      | km/h
 
-UNITS="metric"
+UNITS="imperial"
 
 # Color Settings ______________________________________________________________
 
@@ -117,7 +117,7 @@ function getData {
     # For logging purposes
     # echo " " >> "$HOME/.weather.log"
     # echo `date`" ################################" >> "$HOME/.weather.log"
-    RESPONSE=`curl -s $URL`
+    RESPONSE=`curl -s "$URL"`
     CODE="$?"
     if [ "$1" = "-d" ]; then
         echo $RESPONSE
