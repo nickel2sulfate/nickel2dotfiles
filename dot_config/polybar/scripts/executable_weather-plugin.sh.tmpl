@@ -7,7 +7,7 @@
 APIKEY='{{ (vault "chezmoi/sims.family/nicole/Weatherkey").data.data.Key }}'
 # Leave CITY_NAME empty to pick your location automatically from ipinfo.io.
 # Otherwise set CITY_NAME (and optionally COUNTRY_CODE), e.g. CITY_NAME='Milwaukee'.
-CITY_NAME='Verona,WI'
+CITY_NAME='{{ if eq .machine "laptop" }} {{ else }}{{.weather_city}}{{ end }}'
 COUNTRY_CODE='US'
 # Desired output language
 LANG="en"
